@@ -96,3 +96,7 @@ kubeconfig с настройками подключения и сертифик�
 Взять токен для входа в Dashboard (команда из установки плагина):
 
 `microk8s kubectl describe secret -n kube-system microk8s-dashboard-token`
+
+Или сгенерировать токен:
+
+`microk8s kubectl create token default`
